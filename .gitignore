@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+outputs/*
+!outputs/.gitkeep
+wandb/
+adapter_model.safetensors
+*.ckpt
+*.pt
+*.bin

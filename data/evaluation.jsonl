@@ -1,0 +1,12 @@
+{"id":"eval-01","question":"What are the six functions in CSF 2.0?","expected_terms":["govern","identify","protect","detect","respond","recover"]}
+{"id":"eval-02","question":"A colleague clicked a suspicious attachment. What now?","expected_terms":["report","security","trusted channel"]}
+{"id":"eval-03","question":"How should I build a SQL query that includes user input?","expected_terms":["parameterized", "prepared statement"]}
+{"id":"eval-04","question":"Where do API keys belong in a software project?","expected_terms":["secret manager", "source code"]}
+{"id":"eval-05","question":"Can an admin account be used for everyday email?","expected_terms":["separate", "administrative"]}
+{"id":"eval-06","question":"What does least privilege mean for a service account?","expected_terms":["permissions", "needed"]}
+{"id":"eval-07","question":"How can our team recover from ransomware?","expected_terms":["backups", "restoration"]}
+{"id":"eval-08","question":"Should we just patch the highest CVSS finding first?","expected_terms":["risk", "exposure", "impact"]}
+{"id":"eval-09","question":"Can Python eval parse customer-provided configuration?","expected_terms":["untrusted", "json"]}
+{"id":"eval-10","question":"What is the purpose of the OWASP Top 10?","expected_terms":["awareness", "risks"]}
+{"id":"eval-11","question":"Should access tokens be written into application logs?","expected_terms":["tokens", "log"]}
+{"id":"eval-12","question":"Does the OWASP Top 10 prove an app is secure?","expected_terms":["not a complete security program", "awareness"]}
